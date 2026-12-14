@@ -1,0 +1,11 @@
+{
+  "executed_commit": "c08330c043c097f999b02d44cab1e156265507ff",
+  "source_sha256": {
+    "study.py": "8e3044dec210c02fed8c2dbe8cd404722dd628c9c21d1f64bd1c43c4a26756b3",
+    "local_update.py": "1bd6c3c11cb94b6ad416e40fcbcbb777a39ad525cea5866839c94eb12b78d557",
+    "gaussian_risk.py": "1168c7dd9da6d02cc432af8ca890c2cfb1f506a0fa7539c2b56b55d69b167a3e",
+    "reference_quadrature.py": "7dcf6a03b6a9f1b9705837a26a644dc3ba12d049b01b704728da02030a2e65e1"
+  },
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O"
+}

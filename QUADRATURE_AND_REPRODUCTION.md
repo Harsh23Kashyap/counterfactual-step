@@ -1,0 +1,9 @@
+# Independent integration and numerical reproduction specification
+
+Frozen before any scientific cohort execution. The runner uses binary64 adaptive Simpson integration specified in PROTOCOL.md. The independent reference uses mpmath1.3.0,40decimaldigits, whole-real-line tanh-sinh quadrature, split at zero and the softplus transition. Every unique actual center/scale pair must be checked, not a selected sample. Require absolute disagreement <=2e−9 plus the recorded omitted-tail bound. A disagreement stops validation; do not choose the best reference or tune the cohort afterward.
+
+The separate center oracle uses Decimal with60digits and at least240bisection iterations. Center/derivative/formula checks use absolute tolerance1e−10; accepted guard bounds must dominate true center error within1e−10. Gamma-distance comparisons use tolerance1e−10. Discrete guard state and selected fallback must match the frozen rules; a threshold too close to distinguish independently is reported, not silently counted as an exact match.
+
+Fresh execution on the same recorded runtime must match every scientific body byte for byte. Across Python/math-library platforms, additionally compare every field recursively: keys, cohort order, integer/string/null/boolean outcomes exactly; floating numbers with absolute tolerance2e−9 and relative tolerance1e−10. Report all nonidentical numeric fields and their maximum differences; preserve original archives/hashes. This is numerical portability, not byte identity. Timing and execution metadata are excluded from scientific equality. No platform drift may be used to hide changed guard decisions or endpoints.
+
+Expected population risks are deterministic numerical expectations, not exact rational integrals or Monte Carlo estimates. Binomial probabilities are rational; model centers and integration values are numerical. No confidence interval or additional privacy theorem follows from these checks.

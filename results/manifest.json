@@ -1,0 +1,14 @@
+[
+  {
+    "file": "cases.json.gz",
+    "uncompressed_sha256": "e846255494e6b341a3aa752d7de06efe7806109c2571beb9b69fff94a3ca3ae3"
+  },
+  {
+    "file": "populations.json",
+    "uncompressed_sha256": "d42788f123acfd268ad0c3de9a0ed512304b6b0f8d812f45ab7481551056a6eb"
+  },
+  {
+    "file": "summary.json",
+    "uncompressed_sha256": "cd1201bd4f79db89d46568a6e7a54c6ed143aa4526b91962dadbd112e2f15a8d"
+  }
+]

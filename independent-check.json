@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "cases": 4614,
+  "population_groups": 90,
+  "whole_line_reference_pairs": 12424,
+  "maximum_quadrature_disagreement": 3.482014676592371e-11,
+  "maximum_training_root_error": "9.5566010383538047892793111551685512555145218E-16",
+  "guard_threshold_near_cases": [],
+  "all_means_use_same_public_noise_scale": true
+}

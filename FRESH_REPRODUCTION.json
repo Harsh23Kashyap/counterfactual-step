@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "same_runtime_scientific_bodies_byte_identical": [
+    "manifest.json",
+    "cases.json.gz",
+    "populations.json",
+    "summary.json"
+  ],
+  "execution_metadata_and_timing_excluded": true,
+  "fresh_git_commit_is_input_attestation_not_original_execution_history": true
+}
